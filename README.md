@@ -620,6 +620,7 @@ Here are some ideas to get you started:
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2236-root-equals-sum-of-children](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2236-root-equals-sum-of-children/) | Easy |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -628,6 +629,7 @@ Here are some ideas to get you started:
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2236-root-equals-sum-of-children](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2236-root-equals-sum-of-children/) | Easy |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Geometry
 | Problem Name | Difficulty |
