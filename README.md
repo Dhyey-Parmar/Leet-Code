@@ -113,6 +113,7 @@ Here are some ideas to get you started:
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3075-maximize-happiness-of-selected-children](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3075-maximize-happiness-of-selected-children/) | Medium |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3079-find-the-sum-of-encrypted-integers/) | Easy |
+| [3153-sum-of-digit-differences-of-all-pairs](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3153-sum-of-digit-differences-of-all-pairs/) | Medium |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3471-find-the-largest-almost-missing-integer/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
@@ -216,6 +217,7 @@ Here are some ideas to get you started:
 | [3005-count-elements-with-maximum-frequency](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3120-count-the-number-of-special-characters-i](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
+| [3153-sum-of-digit-differences-of-all-pairs](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3153-sum-of-digit-differences-of-all-pairs/) | Medium |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3471-find-the-largest-almost-missing-integer/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
@@ -303,6 +305,7 @@ Here are some ideas to get you started:
 | [2652-sum-multiples](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2652-sum-multiples/) | Easy |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3079-find-the-sum-of-encrypted-integers/) | Easy |
+| [3153-sum-of-digit-differences-of-all-pairs](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3153-sum-of-digit-differences-of-all-pairs/) | Medium |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3513-number-of-unique-xor-triplets-i/) | Medium |
@@ -467,6 +470,7 @@ Here are some ideas to get you started:
 | [2206-divide-array-into-equal-pairs](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2833-furthest-point-from-origin](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2833-furthest-point-from-origin/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
+| [3153-sum-of-digit-differences-of-all-pairs](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3153-sum-of-digit-differences-of-all-pairs/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
