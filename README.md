@@ -253,6 +253,7 @@ Here are some ideas to get you started:
 | [0678-valid-parenthesis-string](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0860-lemonade-change](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/0860-lemonade-change/) | Easy |
 | [0881-boats-to-save-people](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/0881-boats-to-save-people/) | Medium |
+| [1323-maximum-69-number](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/1323-maximum-69-number/) | Easy |
 | [1386-cinema-seat-allocation](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1927-sum-game](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/1927-sum-game/) | Medium |
@@ -288,6 +289,7 @@ Here are some ideas to get you started:
 | [1175-prime-arrangements](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/1175-prime-arrangements/) | Easy |
 | [1201-ugly-number-iii](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/1201-ugly-number-iii/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
+| [1323-maximum-69-number](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/1323-maximum-69-number/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1360-number-of-days-between-two-dates](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/1360-number-of-days-between-two-dates/) | Easy |
 | [1399-count-largest-group](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/1399-count-largest-group/) | Easy |
