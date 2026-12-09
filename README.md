@@ -311,6 +311,7 @@ Here are some ideas to get you started:
 | [2235-add-two-integers](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2235-add-two-integers/) | Easy |
 | [2409-count-days-spent-together](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2409-count-days-spent-together/) | Easy |
 | [2469-convert-the-temperature](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2469-convert-the-temperature/) | Easy |
+| [2481-minimum-cuts-to-divide-a-circle](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2481-minimum-cuts-to-divide-a-circle/) | Easy |
 | [2485-find-the-pivot-integer](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2485-find-the-pivot-integer/) | Easy |
 | [2652-sum-multiples](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2652-sum-multiples/) | Easy |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
@@ -653,6 +654,7 @@ Here are some ideas to get you started:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0836-rectangle-overlap](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/0836-rectangle-overlap/) | Easy |
+| [2481-minimum-cuts-to-divide-a-circle](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2481-minimum-cuts-to-divide-a-circle/) | Easy |
 ## Primality Test
 | Problem Name | Difficulty |
 | ------- | ------- |
