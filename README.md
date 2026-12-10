@@ -279,6 +279,7 @@ Here are some ideas to get you started:
 | [3075-maximize-happiness-of-selected-children](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3075-maximize-happiness-of-selected-children/) | Medium |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/4000-largest-integer-with-given-digit-sum/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -334,6 +335,7 @@ Here are some ideas to get you started:
 | [3870-count-commas-in-range](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3870-count-commas-in-range/) | Easy |
 | [3871-count-commas-in-range-ii](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3871-count-commas-in-range-ii/) | Medium |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/4000-largest-integer-with-given-digit-sum/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
