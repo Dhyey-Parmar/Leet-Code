@@ -108,6 +108,7 @@ Here are some ideas to get you started:
 | [2678-number-of-senior-citizens](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2678-number-of-senior-citizens/) | Easy |
 | [2706-buy-two-chocolates](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2706-buy-two-chocolates/) | Easy |
 | [2708-maximum-strength-of-a-group](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2708-maximum-strength-of-a-group/) | Medium |
+| [2733-neither-minimum-nor-maximum](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2733-neither-minimum-nor-maximum/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 | [2966-divide-array-into-arrays-with-max-difference](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2966-divide-array-into-arrays-with-max-difference/) | Medium |
@@ -401,6 +402,7 @@ Here are some ideas to get you started:
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2148-count-elements-with-strictly-smaller-and-greater-elements/) | Easy |
 | [2706-buy-two-chocolates](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2706-buy-two-chocolates/) | Easy |
 | [2708-maximum-strength-of-a-group](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2708-maximum-strength-of-a-group/) | Medium |
+| [2733-neither-minimum-nor-maximum](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2733-neither-minimum-nor-maximum/) | Easy |
 | [2966-divide-array-into-arrays-with-max-difference](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2966-divide-array-into-arrays-with-max-difference/) | Medium |
 | [2974-minimum-number-game](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2974-minimum-number-game/) | Easy |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
