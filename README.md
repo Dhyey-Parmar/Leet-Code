@@ -119,6 +119,7 @@ Here are some ideas to get you started:
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3075-maximize-happiness-of-selected-children](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3075-maximize-happiness-of-selected-children/) | Medium |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3079-find-the-sum-of-encrypted-integers/) | Easy |
+| [3142-check-if-grid-satisfies-conditions](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3142-check-if-grid-satisfies-conditions/) | Easy |
 | [3153-sum-of-digit-differences-of-all-pairs](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3153-sum-of-digit-differences-of-all-pairs/) | Medium |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3471-find-the-largest-almost-missing-integer/) | Easy |
@@ -543,6 +544,7 @@ Here are some ideas to get you started:
 | ------- | ------- |
 | [1260-shift-2d-grid](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/1260-shift-2d-grid/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/1672-richest-customer-wealth/) | Easy |
+| [3142-check-if-grid-satisfies-conditions](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3142-check-if-grid-satisfies-conditions/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
