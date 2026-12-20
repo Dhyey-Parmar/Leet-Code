@@ -93,6 +93,7 @@ Here are some ideas to get you started:
 | [2078-two-furthest-houses-with-different-colors](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2078-two-furthest-houses-with-different-colors/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2121-intervals-between-identical-elements](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2121-intervals-between-identical-elements/) | Medium |
 | [2126-destroying-asteroids](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2126-destroying-asteroids/) | Medium |
@@ -535,6 +536,7 @@ Here are some ideas to get you started:
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1996-the-number-of-weak-characters-in-the-game](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/1996-the-number-of-weak-characters-in-the-game/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2296-design-a-text-editor](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2296-design-a-text-editor/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Monotonic Stack
@@ -542,6 +544,7 @@ Here are some ideas to get you started:
 | ------- | ------- |
 | [0739-daily-temperatures](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/0739-daily-temperatures/) | Medium |
 | [1996-the-number-of-weak-characters-in-the-game](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/1996-the-number-of-weak-characters-in-the-game/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
