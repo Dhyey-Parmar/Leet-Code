@@ -183,6 +183,7 @@ Here are some ideas to get you started:
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2129-capitalize-the-title](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2129-capitalize-the-title/) | Easy |
+| [2262-total-appeal-of-a-string](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2278-percentage-of-letter-in-string](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2278-percentage-of-letter-in-string/) | Easy |
 | [2296-design-a-text-editor](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2296-design-a-text-editor/) | Hard |
 | [2409-count-days-spent-together](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2409-count-days-spent-together/) | Easy |
@@ -230,6 +231,7 @@ Here are some ideas to get you started:
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [2121-intervals-between-identical-elements](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2121-intervals-between-identical-elements/) | Medium |
 | [2206-divide-array-into-equal-pairs](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
+| [2262-total-appeal-of-a-string](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2540-minimum-common-value](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2540-minimum-common-value/) | Easy |
 | [2615-sum-of-distances](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2615-sum-of-distances/) | Medium |
@@ -385,6 +387,7 @@ Here are some ideas to get you started:
 | [0877-stone-game](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/0877-stone-game/) | Medium |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1563-stone-game-v](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/1563-stone-game-v/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2708-maximum-strength-of-a-group](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2708-maximum-strength-of-a-group/) | Medium |
 ## Sorting
