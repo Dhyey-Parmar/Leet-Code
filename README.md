@@ -102,6 +102,7 @@ Here are some ideas to get you started:
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2148-count-elements-with-strictly-smaller-and-greater-elements/) | Easy |
 | [2206-divide-array-into-equal-pairs](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2256-minimum-average-difference](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2256-minimum-average-difference/) | Medium |
+| [2274-maximum-consecutive-floors-without-special-floors](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2274-maximum-consecutive-floors-without-special-floors/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
 | [2540-minimum-common-value](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2540-minimum-common-value/) | Easy |
@@ -412,6 +413,7 @@ Here are some ideas to get you started:
 | [2126-destroying-asteroids](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2126-destroying-asteroids/) | Medium |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2148-count-elements-with-strictly-smaller-and-greater-elements/) | Easy |
+| [2274-maximum-consecutive-floors-without-special-floors](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2274-maximum-consecutive-floors-without-special-floors/) | Medium |
 | [2706-buy-two-chocolates](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2706-buy-two-chocolates/) | Easy |
 | [2708-maximum-strength-of-a-group](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2708-maximum-strength-of-a-group/) | Medium |
 | [2733-neither-minimum-nor-maximum](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/2733-neither-minimum-nor-maximum/) | Easy |
