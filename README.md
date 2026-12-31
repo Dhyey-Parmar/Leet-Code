@@ -742,4 +742,8 @@ Here are some ideas to get you started:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/1201-ugly-number-iii/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/Dhyey-Parmar/Leet-Code/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
